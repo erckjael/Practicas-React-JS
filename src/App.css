@@ -1,0 +1,20 @@
+/**
+ * Estilos globales de la aplicación
+ * 
+ * Este archivo contiene estilos que aplican a toda la aplicación
+ * Se resetean algunos estilos por defecto del navegador
+ */
+
+/* Resetear márgenes y padding del body y html */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos del componente App */
+.App {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* Evitar scroll horizontal */
+}

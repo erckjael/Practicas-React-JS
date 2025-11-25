@@ -1,0 +1,203 @@
+/**
+ * Estilos específicos para el componente de Registro
+ * 
+ * Este archivo contiene todos los estilos visuales del formulario
+ * Adaptado desde el CSS original de tu proyecto InvenSys
+ */
+
+/* Estilos del body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal con dos secciones (formulario e imagen) */
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  position: relative;   /* Para posicionar particles.js */
+  z-index: 1;           /* Estar por encima del fondo */
+}
+
+/* Configuración de particles.js */
+#particles-js {
+  height: 100vh;
+  width: 100%;
+  position: fixed;      /* Fijo en la pantalla */
+  z-index: -1;          /* Detrás de todo el contenido */
+  top: 0;
+  left: 0;
+}
+
+/* Sección izquierda (formulario) - 65% del ancho */
+.form-section {
+  width: 65%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Contenedor del formulario */
+.register-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 60px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+  border: 2px solid #8B0000;  /* Rojo oscuro de InvenSys */
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  margin: auto;
+}
+
+/* Logo de InvenSys */
+.register-logo {
+  width: 180px;
+  margin-bottom: 5px;
+}
+
+/* Título del formulario */
+.register-title {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+/* Grupo de cada campo del formulario */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* Etiquetas de los campos */
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  color: #333;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Inputs y selects del formulario */
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+/* Efecto focus en inputs */
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #8B0000;
+}
+
+/* Estilo para inputs con error */
+.input-error {
+  border-color: red !important;
+}
+
+/* Botón de registro */
+.btn-register {
+  background-color: #8B0000;  /* Rojo oscuro de InvenSys */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+/* Efecto hover del botón */
+.btn-register:hover:not(:disabled) {
+  background-color: #a60000;
+}
+
+/* Botón deshabilitado (mientras carga) */
+.btn-register:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Enlaces debajo del formulario */
+.login-links {
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.login-links a {
+  color: #007BFF;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.login-links a:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+/* Mensajes de error de validación */
+.error-message {
+  color: red;
+  font-size: 0.75rem;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Sección derecha (imagen ilustrativa) - 35% del ancho */
+.image-section {
+  width: 35%;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.05);
+  border-top-left-radius: 60px;
+  border-bottom-left-radius: 60px;
+}
+
+/* Imagen de la sección derecha */
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 60px;
+  border-bottom-left-radius: 60px;
+}
+
+/* Responsive: Adaptar para pantallas pequeñas */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .form-section,
+  .image-section {
+    width: 100%;
+  }
+
+  .image-section {
+    display: none; /* Ocultar imagen en móviles */
+  }
+
+  .register-container {
+    max-width: 100%;
+  }
+}

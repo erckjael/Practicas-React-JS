@@ -1,0 +1,31 @@
+/**
+ * Estilos globales base de la aplicación
+ * 
+ * Este archivo contiene estilos que se aplican a nivel global
+ * antes de que se carguen los estilos específicos de componentes
+ */
+
+/* Reset básico para todos los elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos del body */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f2f2f2;
+  overflow-x: hidden; /* Evitar scroll horizontal */
+}
+
+/* Estilos para código */
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
